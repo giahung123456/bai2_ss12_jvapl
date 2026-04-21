@@ -1,0 +1,10 @@
+Phần 1 - Phân tích: Tại sao không cần chỉ định phiên bản (version)?
+Trong Spring Boot, chúng ta thường không cần chỉ định phiên bản vì cơ chế "Dependency Management" của spring-boot-dependencies (thông qua BOM - Bill of Materials).
+
+BOM (Bill of Materials): Khi bạn sử dụng spring-boot-starter-parent hoặc spring-boot-dependencies, nó đã định nghĩa sẵn một danh sách các phiên bản thư viện đã được kiểm thử để đảm bảo tính tương thích với nhau.
+
+Lợi ích: * Tránh xung đột: Đảm bảo các thư viện không bị "đá nhau" về phiên bản (dependency hell).
+
+Tính ổn định: Bạn luôn sử dụng phiên bản được nhóm phát triển Spring Boot khuyên dùng.
+
+Dễ quản lý: Khi nâng cấp Spring Boot, tất cả các thư viện liên quan sẽ tự động cập nhật lên phiên bản tương thích mà không cần bạn phải đi tìm và thay đổi từng dòng một.
